@@ -18,7 +18,6 @@ export default function Navbar({ user, activeView, onLogout, onQuickAdd }) {
   const firstName = user?.nombre || user?.firstName || 'Analista';
   const lastName = user?.apellido || user?.lastName || '';
   const fullName = `${firstName} ${lastName}`.trim();
-  const handle = user?.email ? user.email.split('@')[0] : user?.username || 'pronostika';
   const initials = `${firstName[0] || 'P'}${lastName[0] || ''}`.toUpperCase();
   const avatarSrc = user?.avatarUrl || user?.image;
 
@@ -90,7 +89,7 @@ export default function Navbar({ user, activeView, onLogout, onQuickAdd }) {
           )}
           <div className="text-left hidden sm:block">
             <p className="text-sm font-semibold text-white leading-none">{fullName}</p>
-            <p className="text-xs text-[#10B981] mt-1" >{users?.email}</p>
+            <p className="text-xs text-[#10B981] mt-1">{user?.email}</p>
           </div>
         </div>
 
