@@ -90,7 +90,7 @@ export default function Navbar({ user, activeView, onLogout, onQuickAdd }) {
           )}
           <div className="text-left hidden sm:block">
             <p className="text-sm font-semibold text-white leading-none">{fullName}</p>
-            <p className="text-xs text-[#10B981] mt-1 tabular-nums">@{handle} · 1,240 pts</p>
+            <p className="text-xs text-[#10B981] mt-1" >{users?.email}</p>
           </div>
         </div>
 
