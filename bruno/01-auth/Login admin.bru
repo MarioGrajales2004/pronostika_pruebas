@@ -18,9 +18,9 @@ body:json {
 }
 
 script:post-response {
-if (res.status === 200) {
-  const token = res.body.token || res.body.accessToken || res.body.jwt;
-  bru.setEnvVar("adminToken", token);
+  if (res.status === 200) {
+    const token = res.body.token || res.body.accessToken || res.body.jwt;
+    bru.setEnvVar("adminToken", token);
 }
 }
 
